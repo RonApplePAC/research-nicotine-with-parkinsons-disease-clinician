@@ -1,0 +1,18 @@
+# Changelog
+
+All notable changes to this research synthesis document will be recorded here.
+
+## [1.0.0] - 2026-05-27
+
+### Added
+- Initial research synthesis for: Nicotine with Parkinson's disease
+- Audience: clinician
+- Verified sources: 18
+- Unverified sources: 3 (flagged in references.bib)
+- Files generated:
+  - README.md (topic overview, audience note, citation guidance, unverified source notice)
+  - references.bib (18 verified entries + 3 flagged unverified entries in BibTeX format)
+  - CHANGELOG (this file)
+  - executive-summary.md (600-900 word clinician-facing summary with inline citations)
+  - clinical-deep-dive.md (1500-2500 word comprehensive clinical reference with inline citations)
+  - patient-guide.md (400-600 word plain-language patient guide)
